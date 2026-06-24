@@ -1,0 +1,49 @@
+.appRoot {
+  min-height: 100svh;
+  display: block;
+}
+
+.hsThemeDock {
+  position: fixed;
+  top: 14px;
+  right: 14px;
+  z-index: 130;
+  display: flex;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  backdrop-filter: blur(12px);
+  box-shadow: var(--shadow-soft);
+}
+
+.hsThemeBtn {
+  margin: 0;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  line-height: 1.2;
+}
+
+.hsThemeBtn:hover {
+  color: var(--text-h);
+  background: var(--glass-35);
+}
+
+.hsThemeBtn.hsThemeBtnActive {
+  color: var(--text-h);
+  background: var(--panel-solid);
+  box-shadow: var(--shadow-soft);
+}
+
+html[data-theme="dark"] .hsThemeBtn.hsThemeBtnActive {
+  color: var(--text-h);
+  background: var(--glass-35);
+}
